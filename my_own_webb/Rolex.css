@@ -1,0 +1,25 @@
+body{
+    margin: 0;
+}
+
+header{
+    background: url("images/yui.jpg");
+    padding-top: 500px;
+    background-size: cover;
+}
+
+#rol{
+    width: 450px;
+}
+
+#hil{
+    width: 450px;
+}
+
+#down{
+    width: 390px;
+}
+
+#top{
+    width: 450px;
+}

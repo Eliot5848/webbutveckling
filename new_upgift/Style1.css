@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+}
+
+.container {
+  display: flex;
+}
+
+.box {
+  flex: 1; /* Alla tre delar upp utrymmet lika */
+  background-color: green;
+  color: white;
+  padding: 20px;
+  box-sizing: border-box;
+  border: 1px solid white;
+  border-radius: 10px;
+}

@@ -1,0 +1,33 @@
+p{
+    color: black;
+    font-size: 20px;
+}
+
+
+#map{
+    width: 475px;
+    height: 650px;
+}
+
+#flag{
+     width: 475px;
+}
+}
+
+body {
+  margin: 0; /* remove default space */
+  font-family: Arial, sans-serif;
+}
+
+.top-right {
+  position: absolute;  /* pin the element */
+  top: 10px;           /* 10px from top */
+  right: 10px;         /* 10px from right */
+}
+
+.top-right a {
+  margin-left: 4px;   /* space between links */
+  text-decoration: none;
+  color: blue;
+  font-weight: bold;
+}

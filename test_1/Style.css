@@ -1,0 +1,38 @@
+@charset "UTF-8";
+
+body {
+    display: grid;
+   grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+h2 {
+   font-family:'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+img#B {
+   width: 100%;
+    height: auto;
+    object-fit: cover;
+    clip-path: inset(0 0 0 0);
+    border: 5px solid white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+img#M {
+   width: 100%;
+    height: auto;  
+    object-fit: cover;
+    clip-path: inset(0 0 0 0);
+    border: 5px solid white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-right: 200px;
+}
+
+img#W {
+    width: 55%;
+    height: auto;
+    object-fit: cover;
+    clip-path: inset(0 0 0 0);
+    border: 5px solid white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}

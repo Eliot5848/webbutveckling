@@ -1,0 +1,32 @@
+@charset "UTF-8";
+
+header{
+    background-color: rgb(69, 91, 112);
+    color: rgba(237, 238, 227, 0.582);
+    text-align: center;
+    padding: 60px;
+}
+
+h1{
+    color: whitesmoke;
+    font-weight: normal;
+    margin: 0;
+}
+
+h3{
+    margin: 0;
+
+main{
+    display: flex;
+}
+article, aside{
+    border: 1px solid black;
+}
+
+article{
+    flex: 2;
+}
+
+aside{
+    flex: 1;
+}
